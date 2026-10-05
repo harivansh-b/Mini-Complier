@@ -1,0 +1,27 @@
+Target-code output shape:
+
+--- TARGET CODE ---
+MOV t1, 12
+MOV t2, 14
+MOV x, t2
+MOV t3, 8
+MOV r, t3
+SHL t4, x, 1
+MOV y, t4
+CMP t5, 0
+JE L1
+SHL t6, y, 2
+MOV d, t6
+JMP L2
+L1:
+MOV t7, y
+MOV d, t7
+L2:
+MOV x, 0
+SHL t12, invariant, 1
+L5:
+CMP t10, 0
+JE L6
+...
+JMP L5
+L6:
